@@ -15,3 +15,7 @@ However at later stages the network becomes accurate!
 <img width="489" height="97" alt="image" src="https://github.com/user-attachments/assets/9c78c99f-e1d5-492d-b64f-0920375a5e7a" />
 
 you can also save the weights and biases in a file!
+
+<img width="421" height="585" alt="image" src="https://github.com/user-attachments/assets/ceabb7f9-b72b-431c-8d37-9f04b900cab8" />
+
+Also there's a play mode where user can test different combinations after training is done!
