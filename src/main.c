@@ -54,8 +54,33 @@ int main(){
              else
                  printf("Error!");    
         }
-    } else {
-         printf("Exited successfully!");
+    }
+    printf("\nEntering Play Mode!"); 
+    while(1){
+         int a=0;
+         int b=0;
+         printf("\n----------------------------------");
+         printf("\nEnter First Value : ");
+         scanf("%d", &a);
+         printf("\nEnter Second Value : ");
+         scanf("%d", &b);
+         if((a != 0 && a != 1) || (b != 0 && b != 1)){
+              printf("\nPls use 0 or 1!");
+              continue;
+         }
+         float res = a^b;
+         inputs[0]=a;
+         inputs[1]=b;
+         float targets[OUTPUT_NO]={0};
+         targets[0]=res;
+
+         forwardPass(inputs, hidden, output, weights);
+         int pred = (output[0]>=0.5f)?1:0;
+         printf("\na: %i, b: %i", a, b);
+         printf("\nExpected output : %i", (int)res);
+         printf("\nPredicted Output : %i%s", pred, ANSI_RESET);
+         backwardPass(inputs, hidden, output, targets, weights, 0.5f);
+
     }
     return 0;
 }
