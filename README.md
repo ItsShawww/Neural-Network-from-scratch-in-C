@@ -22,8 +22,8 @@ Also there's a play mode where user can test different combinations after traini
 
 
 <h1>How to use</h1>
--download source code
--create a folder called build
--inside the build folder run cmake .
--then run cmake --build .
+-download source code<br>
+-create a folder called build<br>
+-inside the build folder run cmake . <br>
+-then run cmake --build . <br>
 -run the executable!
