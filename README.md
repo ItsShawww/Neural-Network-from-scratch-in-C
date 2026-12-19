@@ -19,3 +19,11 @@ you can also save the weights and biases in a file!
 <img width="421" height="585" alt="image" src="https://github.com/user-attachments/assets/ceabb7f9-b72b-431c-8d37-9f04b900cab8" />
 
 Also there's a play mode where user can test different combinations after training is done!
+
+
+<h1>How to use</h1>
+-download source code
+-create a folder called build
+-inside the build folder run cmake .
+-then run cmake --build .
+-run the executable!
