@@ -16,9 +16,9 @@ target_include_directories(engine PRIVATE
     src
 )
 
-target_link_libraries(engine PRIVATE
-    m
-)
+if(UNIX AND NOT APPLE)
+    target_link_libraries(engine PRIVATE m)
+endif()
 
 if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(engine PRIVATE -Wall -Wextra -Wpedantic)
